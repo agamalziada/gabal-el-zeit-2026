@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>صندوق في دبي يجمع نحو 1.5 جيجاوات من رياح مصر</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#378ADD;--coral:#D85A30;--teal:#1D9E75;--amber:#BA7517;--gray:#888780;--bg:#fff;--fg:#2c2c2a;--muted:#5f5e5a;--soft:#f1efe8;--line:#e3e1d9;--track:#efede6;--coral-t:#faece7;--coral-d:#993C1D;--teal-t:#e3f3ec;--teal-d:#0F6E50;--amber-t:#fbf0de;--amber-d:#7A4C0D;--blue-t:#e6f0fb;--blue-d:#1F5F9E;--tx:-50%;}
+html[dir=rtl]{--tx:50%;}
+@media(prefers-color-scheme:dark){:root{--blue:#85B7EB;--coral:#F0997B;--teal:#5DCAA5;--amber:#FAC775;--gray:#a3a198;--bg:#1a1a18;--fg:#d3d1c7;--muted:#b4b2a9;--soft:#2c2c2a;--line:#3a3a37;--track:#2c2c2a;--coral-t:#3a2620;--coral-d:#F5B9A3;--teal-t:#1b3029;--teal-d:#8FDCC0;--amber-t:#382d1c;--amber-d:#FAD9A0;--blue-t:#1d2939;--blue-d:#A9CCF2;}}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:"Tajawal",sans-serif;background:var(--bg);color:var(--fg);-webkit-font-smoothing:antialiased;}
+#root{padding:clamp(12px,3vw,20px);}
+.hdr{border-inline-start:3px solid #D85A30;padding-inline-start:10px;margin-bottom:10px;}
+.tag{font-size:clamp(9px,2vw,10px);font-weight:700;letter-spacing:.06em;color:var(--gray);margin-bottom:2px;}
+.ttl{font-size:clamp(13px,3.5vw,15px);font-weight:700;line-height:1.4;margin-bottom:2px;}
+.sub{font-size:clamp(11px,2.5vw,12px);color:var(--muted);line-height:1.5;}
+.callout{background:var(--soft);border-inline-start:3px solid #D85A30;padding:8px 11px;font-size:clamp(11px,2.5vw,12px);color:var(--muted);line-height:1.6;margin:9px 0 12px;font-style:italic;}
+.src{font-size:clamp(9px,2vw,10px);color:var(--gray);margin-top:10px;line-height:1.5;}
+.ins{border-inline-start:3px solid var(--coral);background:var(--coral-t);color:var(--coral-d);padding:9px 12px;border-radius:6px;font-size:clamp(10.5px,2.5vw,11.5px);line-height:1.65;margin-top:12px;font-weight:500;}
+.ins.amber{border-color:var(--amber);background:var(--amber-t);color:var(--amber-d);}
+.ins.teal{border-color:var(--teal);background:var(--teal-t);color:var(--teal-d);}
+.ins.blue{border-color:var(--blue);background:var(--blue-t);color:var(--blue-d);}
+.note{font-size:clamp(9.5px,2.2vw,10.5px);color:var(--muted);line-height:1.6;margin-top:9px;}
+.sec{font-size:clamp(10.5px,2.6vw,11.5px);font-weight:700;margin:4px 0 9px;display:flex;align-items:center;gap:6px;}
+.sec:before{content:"";flex:0 0 auto;width:8px;height:8px;border-radius:2px;background:#D85A30;}
+.gap{height:14px;}
+.lg{display:flex;flex-wrap:wrap;gap:5px 14px;font-size:clamp(9.5px,2.2vw,10.5px);color:var(--muted);margin-top:6px;}
+.lg span{display:inline-flex;align-items:center;gap:5px;}
+.sw{width:12px;height:8px;border-radius:2px;display:inline-block;flex:0 0 auto;}
+.hatch{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.5) 0 2px,transparent 2px 5px);}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block;}
+.hb-row{margin-bottom:clamp(8px,2vw,10px);}
+.hb-lab{display:flex;flex-wrap:wrap;align-items:baseline;gap:1px 7px;margin-bottom:3px;line-height:1.35;}
+.hb-n{font-weight:700;font-size:clamp(10.5px,2.6vw,12px);}
+.hb-s{font-size:clamp(9px,2.2vw,10px);color:var(--muted);}
+.hb-bar{display:flex;align-items:center;gap:8px;}
+.hb-tw{position:relative;flex:1;}
+.hb-track{position:relative;height:clamp(11px,2.6vw,13px);background:var(--track);border-radius:3px;overflow:hidden;}
+.hb-f{position:absolute;top:0;bottom:0;width:0;border-radius:3px;transition:width 1s cubic-bezier(.2,.7,.2,1);}
+.hb-ref{position:absolute;top:-5px;bottom:-5px;width:0;border-inline-start:1.5px dashed var(--fg);opacity:.6;}
+.hb-mk{position:absolute;top:-3px;bottom:-3px;width:0;border-inline-start:2.5px solid var(--fg);}
+.hb-v{flex:0 0 auto;min-width:4.8em;font-weight:800;font-size:clamp(11px,2.8vw,13px);text-align:end;}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+.tile{border-radius:8px;padding:clamp(9px,2.5vw,12px);background:var(--soft);}
+.tile .big{font-size:clamp(20px,5.5vw,26px);font-weight:800;line-height:1.1;}
+.tile .lb{font-size:clamp(10px,2.4vw,11px);margin-top:4px;line-height:1.45;}
+.tile .sm{font-size:clamp(9px,2.1vw,10px);color:var(--muted);margin-top:4px;line-height:1.4;}
+.pop{opacity:0;transition:opacity .5s ease;}
+.cols{display:grid;grid-template-rows:auto auto auto auto;grid-auto-flow:column;grid-auto-columns:minmax(0,120px);justify-content:center;column-gap:clamp(14px,5vw,34px);padding-top:6px;text-align:center;}
+.col{display:contents;}
+.col-v{font-size:clamp(17px,4.6vw,21px);font-weight:800;line-height:1.15;margin-bottom:5px;align-self:end;}
+.col-a{position:relative;height:clamp(120px,32vw,160px);border-bottom:1.5px solid var(--line);}
+.col-f{position:absolute;bottom:0;left:16%;right:16%;height:0;border-radius:5px 5px 0 0;transition:height 1s cubic-bezier(.2,.7,.2,1);}
+.col-na{position:absolute;bottom:0;left:16%;right:16%;border:1.5px dashed var(--gray);border-bottom:none;border-radius:5px 5px 0 0;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:800;color:var(--gray);}
+.col-l{font-size:clamp(10.5px,2.6vw,12px);font-weight:700;margin-top:6px;}
+.col-s{font-size:clamp(9px,2.1vw,10px);color:var(--muted);line-height:1.35;margin-top:2px;}
+.stk{display:flex;height:28px;border-radius:5px;overflow:hidden;background:var(--track);}
+.stk>div{width:0;height:100%;display:flex;align-items:center;justify-content:center;font-size:clamp(9px,2.2vw,10.5px);font-weight:800;color:#fff;transition:width 1s cubic-bezier(.2,.7,.2,1);overflow:hidden;white-space:nowrap;}
+
+.cgw-row{display:flex;flex-wrap:wrap;gap:10px 22px;}
+.cgw{flex:1 1 240px;min-width:0;}
+.col-sep{height:100%;border-inline-start:1.5px dashed var(--gray);margin-inline-start:6px;opacity:.7;}
+.col-f.h{opacity:.6;}
+.cols .col-l{font-size:clamp(9px,2.3vw,11px);}
+.g3w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;}
+@media(max-width:420px){.g3w{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.waf{display:grid;grid-template-columns:repeat(10,1fr);gap:3px;width:min(200px,100%);}
+.waf i{aspect-ratio:1/1;border-radius:2px;background:var(--track);}
+.wrow{display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
+.wtxt{flex:1 1 170px;}
+.brk{position:relative;height:26px;margin-bottom:3px;}
+.brk-b{position:absolute;inset-inline-start:0;bottom:0;height:8px;border:1.5px solid var(--coral);border-bottom:none;border-radius:4px 4px 0 0;}
+.brk-b span{position:absolute;bottom:10px;inset-inline-start:0;font-size:clamp(10px,2.5vw,11px);font-weight:800;color:var(--coral);white-space:nowrap;}
+.bl{margin-top:12px;display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:7px 10px;align-items:center;font-size:clamp(10.5px,2.6vw,11.5px);}
+.bl .sw{width:11px;height:11px;}
+.bl .v{font-weight:800;text-align:end;white-space:nowrap;}
+.bl .p{color:var(--muted);text-align:end;min-width:3.2em;}
+.bl .hr{grid-column:1/-1;height:0;border-top:1px dashed var(--line);margin:1px 0;}
+.sb{position:relative;}
+.sb-r{display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr) 4.6em;gap:8px;align-items:center;padding:5px 0;}
+.sb-l{font-size:clamp(10.5px,2.6vw,12px);line-height:1.3;font-weight:600;}
+.sb-tw{position:relative;height:16px;}
+.sb-t{position:absolute;inset:0;background:var(--track);border-radius:3px;overflow:hidden;}
+.sb-f{position:absolute;top:0;bottom:0;width:0;transition:width 1s cubic-bezier(.2,.7,.2,1);}
+.sb-v{font-weight:800;font-size:clamp(11px,2.8vw,13px);text-align:end;}
+.sb-ov{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,38%) minmax(0,1fr) 4.6em;gap:8px;pointer-events:none;z-index:2;}
+.sb-oc{position:relative;}
+.sb-z{position:absolute;top:2px;bottom:2px;width:0;border-inline-start:1.5px solid var(--muted);}
+.stw{position:relative;}
+.tgt{position:absolute;top:-6px;bottom:-6px;width:0;border-inline-start:2px dashed var(--fg);z-index:2;}
+.tgl{font-size:clamp(9.5px,2.3vw,10.5px);font-weight:700;margin-top:10px;display:flex;align-items:center;gap:6px;}
+.pk{display:flex;align-items:flex-start;gap:0;margin-top:6px;}
+.pk-i{flex:1;text-align:center;position:relative;padding-top:18px;}
+.pk-i:before{content:"";position:absolute;top:7px;inset-inline-start:0;inset-inline-end:0;height:2px;background:var(--line);}
+.pk-i:after{content:"";position:absolute;top:2px;inset-inline-start:50%;transform:translateX(var(--tx));width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid var(--bg);}
+.pk-y{font-size:clamp(11px,2.8vw,13px);font-weight:800;color:var(--c);}
+.pk-s{font-size:clamp(9px,2.1vw,10px);color:var(--muted);}
+
+
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px;}
+.tabs button{font-family:inherit;font-size:clamp(10px,2.4vw,11.5px);font-weight:700;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:20px;padding:4px 11px;cursor:pointer;}
+.tabs button.on{color:#fff;border-color:transparent;}
+svg text{font-family:"Tajawal",sans-serif;}
+.tl{position:relative;padding-inline-start:16px;border-inline-start:2px solid var(--line);margin-inline-start:6px;}
+.tl-y{font-weight:800;font-size:clamp(12px,3vw,14px);margin:10px 0 4px;position:relative;}
+.tl-y:before{content:"";position:absolute;inset-inline-start:-23px;top:5px;width:10px;height:10px;border-radius:50%;background:#D85A30;border:2px solid var(--bg);}
+.tl-i{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:2px 8px;font-size:clamp(10px,2.4vw,11.5px);padding:4px 0;border-bottom:1px dashed var(--line);}
+.tl-d{color:var(--muted);font-weight:700;}
+.bdg{display:inline-block;font-size:.85em;font-weight:800;border-radius:4px;padding:0 6px;margin-inline-end:6px;}
+.up{background:var(--coral-t);color:var(--coral-d);} .dn{background:var(--teal-t);color:var(--teal-d);} .gs{background:var(--amber-t);color:var(--amber-d);}
+.tbl{width:100%;border-collapse:collapse;font-size:clamp(10.5px,2.6vw,12px);}
+.tbl th{font-weight:700;color:var(--muted);text-align:start;padding:5px 4px;border-bottom:1.5px solid var(--line);font-size:.92em;}
+.tbl td{padding:6px 4px;border-bottom:1px dashed var(--line);}
+.tbl td.n{font-weight:800;text-align:end;white-space:nowrap;}
+.ev{border-inline-start:3px solid var(--c);background:var(--soft);border-radius:6px;padding:8px 11px;margin-bottom:8px;}
+.ev .d{font-size:clamp(9.5px,2.2vw,10.5px);font-weight:800;color:var(--c);}
+.ev .t{font-size:clamp(10.5px,2.6vw,12px);font-weight:700;margin-top:2px;line-height:1.45;}
+.ev .s{font-size:clamp(9.5px,2.3vw,10.5px);color:var(--muted);margin-top:3px;line-height:1.5;}
+
+</style>
+</head>
+<body><div id="root">
+<style>
+.kg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0 14px;}
+.kg3{grid-template-columns:repeat(3,minmax(0,1fr));}
+@media(max-width:520px){.kg,.kg3{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.br{display:grid;grid-template-columns:10.5em minmax(0,1fr);gap:8px;align-items:center;margin:7px 0;font-size:clamp(10px,2.4vw,11.5px);}
+.br .lbl{font-weight:700;line-height:1.3;}
+.trk{background:var(--track);border-radius:4px;height:22px;position:relative;overflow:hidden;}
+.fill{position:absolute;top:0;bottom:0;inset-inline-start:0;border-radius:4px;display:flex;align-items:center;padding-inline-start:8px;color:#fff;font-weight:800;font-size:clamp(10px,2.4vw,11.5px);white-space:nowrap;}
+.rng{position:absolute;top:0;bottom:0;background:repeating-linear-gradient(45deg,var(--coral) 0 4px,transparent 4px 8px);opacity:.55;}
+.rng.b{background:repeating-linear-gradient(45deg,var(--blue) 0 4px,transparent 4px 8px);}
+.out{position:absolute;top:0;bottom:0;display:flex;align-items:center;font-weight:800;font-size:clamp(10px,2.4vw,11.5px);color:var(--fg);padding-inline-start:6px;white-space:nowrap;}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 14px;}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:4px 0 14px;}
+@media(max-width:560px){.two,.three{grid-template-columns:1fr;}}
+.box{background:var(--soft);border-radius:8px;padding:10px 12px;}
+.box h4{font-size:clamp(11px,2.6vw,12.5px);margin-bottom:6px;}
+.box .big2{font-size:clamp(18px,5vw,24px);font-weight:800;color:var(--coral);line-height:1.1;}
+.box li{list-style:none;font-size:clamp(10px,2.4vw,11.3px);line-height:1.55;padding:3px 0;border-bottom:1px dashed var(--line);}
+.box li:last-child{border-bottom:0;}
+.box li b{font-weight:800;}
+.ph{border-top:4px solid var(--c);}
+.tlx{border-inline-start:2px solid var(--line);margin-inline-start:4px;padding-inline-start:14px;}
+.ev{position:relative;}
+.ev:before{content:"";position:absolute;inset-inline-start:-21px;top:12px;width:8px;height:8px;border-radius:50%;background:var(--c);border:2px solid var(--bg);}
+.ev.key{background:var(--coral-t);}
+.map{width:100%;height:auto;display:block;margin:4px 0 6px;}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font-size:clamp(10px,2.4vw,11px);margin:4px 0 8px;color:var(--muted);}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-inline-end:5px;vertical-align:middle;}
+.stk{display:flex;height:26px;border-radius:5px;overflow:hidden;margin:4px 0 2px;}
+.stk div{display:flex;gap:5px;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:clamp(10px,2.4vw,11.5px);white-space:nowrap;}
+.cap{font-size:clamp(10px,2.4vw,11px);font-weight:700;margin-top:8px;}
+.deal{background:var(--soft);border-radius:8px;padding:9px 12px;margin-bottom:8px;border-inline-start:4px solid var(--c);}
+.deal .h{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap;}
+.deal .n{font-weight:800;font-size:clamp(11px,2.7vw,12.5px);}
+.deal .st{font-size:clamp(9.5px,2.2vw,10.5px);font-weight:800;border-radius:4px;padding:1px 7px;background:var(--bg);color:var(--c);}
+.deal p{font-size:clamp(10px,2.4vw,11.2px);line-height:1.6;margin-top:4px;color:var(--fg);}
+.note{font-size:clamp(9.5px,2.2vw,10.5px);color:var(--muted);line-height:1.6;margin:6px 0 10px;}
+.donut{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:center;margin:6px 0 12px;}
+.q{background:var(--soft);border-inline-start:4px solid var(--coral);border-radius:6px;padding:10px 12px;font-size:clamp(10.5px,2.6vw,12px);line-height:1.65;margin:8px 0 12px;}
+.q span{display:block;font-size:.85em;color:var(--muted);margin-top:4px;}
+</style><div class="hdr"><p class="tag">زاوية ثالثة | من هي «ألكازار»؟</p><p class="ttl">صندوق في دبي يجمع نحو 1.5 جيجاوات من رياح مصر</p><p class="sub">مدير صناديق بنية تحتية للطاقة المتجددة، أسسه دانيال كالديرون في 2014، ومقر صناديقه لوكسمبورغ</p></div><div class="kg"><div class="tile"><p class="big" style="color:var(--coral)"><span dir="ltr">2014</span></p><p class="lb">سنة التأسيس</p></div><div class="tile"><p class="big" style="color:var(--coral)"><span dir="ltr">$730M+</span></p><p class="lb">رأس مال جمعته عبر صندوقين</p></div><div class="tile"><p class="big" style="color:var(--coral)"><span dir="ltr">1,487</span></p><p class="lb">ميجاوات في ثلاثة مشروعات رياح بمصر</p></div><div class="tile"><p class="big" style="color:var(--coral)"><span dir="ltr">2 GW</span></p><p class="lb">مذكرة تفاهم لمشروع رياح إضافي (نوفمبر 2024)</p></div></div><p class="sec">محفظة «ألكازار» في رياح مصر (ميجاوات)</p><div class="br" style="grid-template-columns:13em minmax(0,1fr)"><span class="lbl">جبل الزيت: استحواذ على محطات قائمة (2026)</span><div class="trk"><div class="fill" style="width:96.7%;background:var(--coral)"><span dir="ltr">580</span></div></div></div><div class="br" style="grid-template-columns:13em minmax(0,1fr)"><span class="lbl">«نيات» و«رسغا»: محطتان جديدتان، تكلفة 626 مليون دولار، تشغيل نهاية 2028</span><div class="trk"><div class="fill" style="width:83.3%;background:var(--blue)"><span dir="ltr">500</span></div></div></div><div class="br" style="grid-template-columns:13em minmax(0,1fr)"><span class="lbl">الزعفرانة: اتفاقية شراء طاقة لمحطة جديدة (أغسطس 2026)</span><div class="trk"><div class="fill" style="width:67.8%;background:var(--teal)"><span dir="ltr">407</span></div></div></div><div class="q">«يسعد ألكازار أن تسهم بهذا المشروع في جهود الخصخصة التي تبذلها مصر بدعم من صندوق النقد الدولي»<span>دانيال كالديرون، الشريك المؤسس والمدير الإداري، يونيو 2026</span></div><div class="two"><div class="box "><h4>الصناديق</h4><ul><li>الصندوق الأول (2014): حشد نحو 750 مليون دولار في أصول رياح وطاقة شمسية، وتخارج في 2021</li><li>الصندوق الثاني: أُغلق على 490 مليون دولار في مايو 2024</li><li>الصندوق الثالث: يملك الشركات الثلاث ذات الغرض الخاص التي تشتري محطات جبل الزيت</li></ul></div><div class="box "><h4>على جانبي الصفقة</h4><ul><li>مؤسسة التمويل الدولية، والبنك الأوروبي، وبنك الاستثمار الأوروبي، وDEG الألماني، والبنك الآسيوي، وProparco الفرنسية، وFMO الهولندي: مستثمرون في صندوق «ألكازار»</li><li>وبعضها مُقرض لمشروعاتها في مصر، ومنها قروض شراء جبل الزيت</li></ul></div></div><p class="src">المصدر: «ألكازار»، ومؤسسة التمويل الدولية، والبنك الأوروبي لإعادة الإعمار والتنمية، والشركة المصرية لنقل الكهرباء، وبنك الاستثمار الأوروبي. إجمالي المحفظة بحساب «زاوية ثالثة».</p>
+</div>
+
+<script>
+(function(){setTimeout(function(){var a=document.querySelectorAll("[data-w]");for(var i=0;i<a.length;i++){a[i].style.width=a[i].getAttribute("data-w");}var b=document.querySelectorAll("[data-h]");for(var j=0;j<b.length;j++){b[j].style.height=b[j].getAttribute("data-h");}var c=document.querySelectorAll(".pop");for(var k=0;k<c.length;k++){c[k].style.opacity="1";}},180);})();
+(function(){function notify(){var h=document.getElementById("root").offsetHeight;window.parent.postMessage({type:"chartResize",height:h},"*");}
+setTimeout(notify,1400);window.addEventListener("resize",notify);
+try{new ResizeObserver(function(){setTimeout(notify,80);}).observe(document.body);}catch(e){}})();
+</script></body></html>
